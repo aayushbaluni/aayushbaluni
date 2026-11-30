@@ -42,7 +42,7 @@ Merged PRs across **25 open-source repositories** — **29 contributions** and c
 | [**strapi**](https://github.com/strapi/strapi) | ⭐ 73.6k | 1 | [#28008](https://github.com/strapi/strapi/pull/28008) — fix(deps): bump the pinned axios and handlebars past thei... |
 | [**twenty**](https://github.com/twentyhq/twenty) | ⭐ 61.7k | 1 | [#20192](https://github.com/twentyhq/twenty/pull/20192) — fix: handle missing file entity in avatar deletion listener |
 | [**Flowise**](https://github.com/FlowiseAI/Flowise) | ⭐ 55.6k | 1 | [#5993](https://github.com/FlowiseAI/Flowise/pull/5993) — fix: migrate Weaviate to weaviate-client v3 for agentKnow... |
-| [**bruno**](https://github.com/usebruno/bruno) | ⭐ 48.6k | 1 | [#9512](https://github.com/usebruno/bruno/pull/9512) — fix(app): apply form bodies when a cURL command is pasted... |
+| [**bruno**](https://github.com/usebruno/bruno) | ⭐ 48.7k | 1 | [#9512](https://github.com/usebruno/bruno/pull/9512) — fix(app): apply form bodies when a cURL command is pasted... |
 | [**agno**](https://github.com/agno-agi/agno) | ⭐ 43.3k | 1 | [#7766](https://github.com/agno-agi/agno/pull/7766) — fix: preserve Anthropic server tool content blocks in mes... |
 | [**directus**](https://github.com/directus/directus) | ⭐ 38.8k | 1 | [#27121](https://github.com/directus/directus/pull/27121) — Fix batch update failures in the MCP files tool |
 | [**medusa**](https://github.com/medusajs/medusa) | ⭐ 37.5k | 1 | [#15109](https://github.com/medusajs/medusa/pull/15109) — fix(file-s3): encode URL path segments individually to pr... |
