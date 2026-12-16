@@ -50,7 +50,7 @@ Merged PRs across **26 open-source repositories** — **30 contributions** and c
 | [**pnpm**](https://github.com/pnpm/pnpm) | ⭐ 37.3k | 2 | [#11426](https://github.com/pnpm/pnpm/pull/11426) — fix: apply nodeDownloadMirrors from workspace config to N... |
 | [**podman**](https://github.com/podman-container-tools/podman) | ⭐ 33.5k | 1 | [#28633](https://github.com/podman-container-tools/podman/pull/28633) — fix: include IPRange in Docker-compat network IPAM config |
 | [**Scrapegraph-ai**](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | ⭐ 33.1k | 1 | [#1126](https://github.com/ScrapeGraphAI/Scrapegraph-ai/pull/1126) — fix(graph): expose when the 8192 token fallback was used |
-| [**serena**](https://github.com/oraios/serena) | ⭐ 32.2k | 1 | [#1884](https://github.com/oraios/serena/pull/1884) — fix(clojure): declare didChangeWatchedFiles client capabi... |
+| [**serena**](https://github.com/oraios/serena) | ⭐ 32.3k | 1 | [#1884](https://github.com/oraios/serena/pull/1884) — fix(clojure): declare didChangeWatchedFiles client capabi... |
 | [**haystack**](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | 1 | [#10851](https://github.com/deepset-ai/haystack/pull/10851) — docs: fix OpenAPIServiceConnector and OpenAPIServiceToFun... |
 | [**prefect**](https://github.com/PrefectHQ/prefect) | ⭐ 24.3k | 1 | [#23307](https://github.com/PrefectHQ/prefect/pull/23307) — Fix `filter_files` aborting on a directory symlink cycle |
 | [**windmill**](https://github.com/windmill-labs/windmill) | ⭐ 19.1k | 1 | [#9007](https://github.com/windmill-labs/windmill/pull/9007) — fix: bind MySQL table listing to configured database name |
