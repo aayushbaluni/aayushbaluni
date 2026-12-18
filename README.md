@@ -52,7 +52,7 @@ Merged PRs across **26 open-source repositories** — **30 contributions** and c
 | [**Scrapegraph-ai**](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | ⭐ 33.2k | 1 | [#1126](https://github.com/ScrapeGraphAI/Scrapegraph-ai/pull/1126) — fix(graph): expose when the 8192 token fallback was used |
 | [**serena**](https://github.com/oraios/serena) | ⭐ 32.3k | 1 | [#1884](https://github.com/oraios/serena/pull/1884) — fix(clojure): declare didChangeWatchedFiles client capabi... |
 | [**haystack**](https://github.com/deepset-ai/haystack) | ⭐ 27.3k | 1 | [#10851](https://github.com/deepset-ai/haystack/pull/10851) — docs: fix OpenAPIServiceConnector and OpenAPIServiceToFun... |
-| [**prefect**](https://github.com/PrefectHQ/prefect) | ⭐ 24.3k | 1 | [#23307](https://github.com/PrefectHQ/prefect/pull/23307) — Fix `filter_files` aborting on a directory symlink cycle |
+| [**prefect**](https://github.com/PrefectHQ/prefect) | ⭐ 24.4k | 1 | [#23307](https://github.com/PrefectHQ/prefect/pull/23307) — Fix `filter_files` aborting on a directory symlink cycle |
 | [**windmill**](https://github.com/windmill-labs/windmill) | ⭐ 19.1k | 1 | [#9007](https://github.com/windmill-labs/windmill/pull/9007) — fix: bind MySQL table listing to configured database name |
 | [**effect**](https://github.com/Effect-TS/effect) | ⭐ 18.0k | 1 | [#6178](https://github.com/Effect-TS/effect/pull/6178) — fix(ai-openai): deduplicate response.output items to prev... |
 | [**logto**](https://github.com/logto-io/logto) | ⭐ 15.1k | 1 | [#8747](https://github.com/logto-io/logto/pull/8747) — fix: tighten URL detection in email connector to avoid fa... |
