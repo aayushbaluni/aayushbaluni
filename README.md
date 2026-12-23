@@ -1,38 +1,27 @@
 # Ayush Baluni
 
-**Software Engineer** · Building AI agents & Web3 infra from Bangalore, India · Shipping in public
+**AI Systems & Agent Infrastructure Engineer · BUSINESSNEXT · India (Delhi NCR)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-baluni-1469a4241/) [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AyushBalun16749) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/aayushbaluni) [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abaluni6@gmail.com)
+I build production AI products that can take actions, collaborate, and verify their own work — from voice and always-on agents to self-hosted inference and autonomous software delivery.
 
----
+[Portfolio](https://www.ayushbaluni.in/) · [LinkedIn](https://www.linkedin.com/in/ayush-baluni-1469a4241/) · [Email](mailto:abaluni6@gmail.com) · [X](https://x.com/AyushBalun16749)
 
-I write code that talks to blockchains, spins up AI agents, and automates things that shouldn't need a human in the loop. Currently a Software Engineer at [ShyftLabs](https://shyftlabs.io), where I build things that ship to production — not just demos.
+## What I build
 
-My stack lives at the intersection of AI infra, Solana, and full-stack engineering. I've shipped 15+ projects, won 2 internal hackathons, and contributed fixes to repos like Flowise, Reth, and Haystack. Most of my best commits happen after midnight.
+- **Enterprise agents at BUSINESSNEXT** — phone-based workflow execution, outbound voice screening, always-on agents with computers, meeting digital twins, and verified ticket-to-deployment workflows.
+- **[ContribOS](https://github.com/aayushbaluni/contribos)** — AI-assisted open-source issue triage, patch generation, reproduction, testing, and human review.
+- **[Agent Vault](https://github.com/aayushbaluni/agent-vault-control-panel)** — Rust runtime control plane for agent progress tracking, state revalidation, and policy enforcement.
+- **AgentReady** — agent-ready business websites, structured metadata, MCP tools, and AI visibility monitoring.
+- **[Video Automation](https://github.com/aayushbaluni/Video-Automation-Creation)** — queue-driven generative media pipeline from research and narration to rendering.
+- **[LTX-2 video pipeline](https://github.com/aayushbaluni/ltx2-video-pipeline)** — ComfyUI orchestration and GPU-powered video generation.
+- **Local inference** — open-weight coding models, model serving, quantization and agent harness evaluation.
 
----
+## Open-source contributions
 
-## What I'm building
-
-- **[Prompt To Video](https://github.com/aayushbaluni/Video-Automation-Creation)** — End-to-end YouTube Shorts pipeline: AI script → TTS → image gen → auto-upload. Zero manual editing. `TypeScript` `Python` `FFmpeg`
-- **[Contrib Os](https://github.com/aayushbaluni/contribos)** — CLI tool that maps your open-source footprint — finds repos you've touched, PRs you've merged, and projects worth contributing to next. `TypeScript`
-- **[Agent Vault - The Firewall You Need](https://github.com/aayushbaluni/agent-vault-control-panel)** — Low-level Rust control plane for managing AI agent vaults — access policies, secret rotation, and runtime isolation for autonomous agents. `Rust`
-
----
-
-## What I'm doing right now
-
-- Actively looking for collaborations in AI infra, agent systems, and Web3 products — if you're building something real, let's talk
-- Deep in Rust systems programming and advanced LLM orchestration patterns
-- Scaling agentic fact engines for real-time on-chain intelligence
-- Open to consulting on AI agents, crypto safety tooling, and MCP integrations
-
----
-
-## Open Source
+I design and own AI-assisted contribution workflows with reproducibility, verification and review before submission. My contribution history includes fixes accepted by maintainers of AI, developer tooling, infrastructure and distributed systems projects.
 
 <!-- CONTRIBUTIONS:START -->
-Merged PRs across **27 open-source repositories** — **32 contributions** and counting.
+**36 external merged PRs across 30 repositories**, including **32 merges across 27 projects with 100+ GitHub stars**. The established projects have over **1.12M combined repository stars** (not personal stars).
 
 | Repository | Stars | PRs | Recent Contribution |
 |------------|-------|-----|---------------------|
@@ -65,35 +54,17 @@ Merged PRs across **27 open-source repositories** — **32 contributions** and c
 | [**sdk-typescript**](https://github.com/temporalio/sdk-typescript) | ⭐ 962 | 1 | [#2036](https://github.com/temporalio/sdk-typescript/pull/2036) — fix: clean up childWorkflowComplete entry on child start ... |
 <!-- CONTRIBUTIONS:END -->
 
----
+## Engineering background
 
-## Stack
+- **BUSINESSNEXT** — AI Full Stack Developer (Jul 2026–present).
+- **ShyftLabs** — Software Developer (Apr 2024–Jul 2026); previously Software Developer Intern. Worked on systems supporting 6M+ yearly pricing changes and a vendor portal associated with $4.5M+ ARR; led a five-engineer team.
+- **Independent engineering** — 15+ freelance projects across AI, web and Web3.
+- **B.Tech, Computer Science Engineering** — Poornima College of Engineering (2020–2024); two-time internal hackathon winner.
 
-`TypeScript` `Python` `Rust` `Solana` `React` `Next.js` `NestJS` `Solidity` `Web3.js` `OpenAI` `Docker` `PostgreSQL` `MongoDB` `AWS`
+## Technical focus
 
----
+**AI and agents:** LLM orchestration, MCP, A2A, voice AI, browser and computer use, RAG, evaluations  
+**Infrastructure:** Rust, Python, TypeScript, FastAPI, Axum, gRPC, NATS, Redis, PostgreSQL, Docker, AWS, local inference  
+**Products:** React, Next.js, Node.js, Fastify, ComfyUI, FFmpeg, Web3 and Solana
 
-## A few things about me
-
-- Solana maxi who still reads Ethereum research papers and Rust source code for fun on weekends
-- Hackathon addict — 2x winner, and already scoping the next one
-- Most productive between midnight and 3am; the best commits have timestamps to prove it
-- Currently teaching myself low-level Rust — not because I have to, because I want to understand what's actually happening under the hood
-- Grew up between the Dehradun hills and a terminal; now building AI and Web3 products from Bangalore
-- 1000+ DSA problems solved — LeetCode, Codeforces — still going
-
----
-
-```
-consistency >> perfection
-
-every repo started ugly. every agent broke in prod.
-every PR got review comments. shipped anyway.
-iterated. got better. repeat.
-
-the diff between mediocre and good isn't talent —
-it's the number of times you pushed past 'good enough'
-and opened a new branch.
-```
-
-**[abaluni6@gmail.com](mailto:abaluni6@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ayush-baluni-1469a4241/)** · **[X @AyushBalun16749](https://x.com/AyushBalun16749)**
+[Explore my portfolio and verified work →](https://www.ayushbaluni.in/)
