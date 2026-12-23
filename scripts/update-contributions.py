@@ -1,14 +1,10 @@
-"""
-Fetches merged PRs by a GitHub user across all public repos
-and updates the README with a dynamic Open Source Contributions section.
-"""
+"""Refresh the profile's public upstream contribution ledger."""
 
+import json
 import os
 import re
-import json
+import urllib.parse
 import urllib.request
-import urllib.error
-from datetime import datetime
 
 GITHUB_USERNAME = "aayushbaluni"
 README_PATH = os.path.join(os.path.dirname(__file__), "..", "README.md")
@@ -18,144 +14,113 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MIN_STARS = 100
 
 
-def github_api(url: str) -> tuple[list | dict, dict]:
+def github_api(url: str) -> tuple[dict, dict]:
     headers = {"Accept": "application/vnd.github+json", "User-Agent": GITHUB_USERNAME}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req) as resp:
-        data = json.loads(resp.read().decode())
-        resp_headers = dict(resp.headers)
-    return data, resp_headers
+    request = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.loads(response.read().decode()), dict(response.headers)
 
 
 def fetch_merged_prs() -> list[dict]:
-    prs = []
-    page = 1
-    while True:
-        url = (
-            f"https://api.github.com/search/issues?"
-            f"q=author:{GITHUB_USERNAME}+type:pr+is:merged+-user:{GITHUB_USERNAME}"
-            f"&sort=updated&order=desc&per_page=100&page={page}"
-        )
-        try:
-            data, _ = github_api(url)
-        except urllib.error.HTTPError as e:
-            raise RuntimeError(f"GitHub PR search failed: {e.code} {e.reason}") from e
+    """Search public merged PRs; do not count personal or inaccessible work."""
+    prs = {}
+    for page in range(1, 11):
+        params = urllib.parse.urlencode({
+            "q": f"author:{GITHUB_USERNAME} type:pr is:merged is:public -user:{GITHUB_USERNAME}",
+            "sort": "updated", "order": "desc", "per_page": 100, "page": page,
+        })
+        data, _ = github_api(f"https://api.github.com/search/issues?{params}")
+        if data.get("incomplete_results") or data.get("total_count", 0) > 1000:
+            raise RuntimeError("Incomplete GitHub search: preserving the previous README.")
         items = data.get("items", [])
-        if not items:
-            break
         for item in items:
-            repo_url = item.get("repository_url", "")
-            repo_name = "/".join(repo_url.split("/")[-2:]) if repo_url else "unknown"
-            prs.append({
-                "title": item["title"],
-                "url": item["html_url"],
-                "repo": repo_name,
-                "repo_url": f"https://github.com/{repo_name}",
-                "merged_at": item.get("pull_request", {}).get("merged_at", item.get("closed_at", "")),
-                "number": item["number"],
-            })
+            repo = "/".join(item["repository_url"].split("/")[-2:])
+            if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+                continue
+            if repo.split("/")[0].lower() == GITHUB_USERNAME.lower():
+                continue
+            number = int(item["number"])
+            key = (repo.lower(), number)
+            prs[key] = {"repo": repo, "number": number}
         if len(items) < 100:
             break
-        page += 1
-    return prs
+    return list(prs.values())
 
 
-def get_repo_stars(repo: str) -> int:
-    try:
-        data, _ = github_api(f"https://api.github.com/repos/{repo}")
-        return data.get("stargazers_count", 0)
-    except urllib.error.HTTPError:
+def upstream_stars(repo: str) -> int:
+    """Require external, public, organization-owned, non-fork upstream projects."""
+    if repo.split("/")[0].lower() == GITHUB_USERNAME.lower():
         return 0
+    data, _ = github_api(f"https://api.github.com/repos/{repo}")
+    if (
+        data.get("private")
+        or data.get("visibility") != "public"
+        or data.get("fork")
+        or data.get("owner", {}).get("type") != "Organization"
+    ):
+        return 0
+    return int(data.get("stargazers_count", 0))
 
 
 def format_stars(count: int) -> str:
-    if count >= 1000:
-        return f"{count / 1000:.1f}k"
-    return str(count)
+    return f"{count / 1000:.1f}k" if count >= 1000 else str(count)
 
 
 def build_section(prs: list[dict]) -> str:
-    if not prs:
-        return "_No merged PRs found yet. Check back soon!_"
-
-    repo_groups: dict[str, list[dict]] = {}
+    groups = {}
+    canonical = {}
     for pr in prs:
-        repo_groups.setdefault(pr["repo"], []).append(pr)
+        repo = pr["repo"]
+        key = repo.lower()
+        canonical.setdefault(key, repo)
+        groups.setdefault(key, set()).add(int(pr["number"]))
 
-    repos_with_stars = []
-    for repo, repo_prs in repo_groups.items():
-        stars = get_repo_stars(repo)
+    included = []
+    for key, numbers in groups.items():
+        repo = canonical[key]
+        stars = upstream_stars(repo)
         if stars >= MIN_STARS:
-            repos_with_stars.append((repo, repo_prs, stars))
-    repos_with_stars.sort(key=lambda x: x[2], reverse=True)
+            included.append((repo, sorted(numbers, reverse=True), stars))
+    included.sort(key=lambda entry: (-entry[2], entry[0].lower()))
+    if not included:
+        raise RuntimeError("No qualifying upstream repositories: preserving the previous README.")
 
-    if not repos_with_stars:
-        return "_No merged PRs in repos with 100+ stars yet. Check back soon!_"
-
-    lines = []
-    total_prs = sum(len(rp) for _, rp, _ in repos_with_stars)
-    total_repos = len(repos_with_stars)
-    combined_stars = sum(stars for _, _, stars in repos_with_stars)
-    lines.append(
-        f"**{total_prs} merged PRs across {total_repos} established open-source repositories ({MIN_STARS}+ stars each)** "
-        f"with **{combined_stars:,} combined repository stars**. Personal repositories and small personal-project contributions are excluded.\n"
-    )
-
-    lines.append("| Repository | Stars | PRs | Recent Contribution |")
-    lines.append("|------------|-------|-----|---------------------|")
-
-    for repo, repo_prs, stars in repos_with_stars:
-        repo_short = repo.split("/")[-1]
-        stars_display = format_stars(stars)
-        pr_count = len(repo_prs)
-        latest = repo_prs[0]
-        pr_link = f"[#{latest['number']}]({latest['url']})"
-        title = latest["title"]
-        if len(title) > 60:
-            title = title[:57] + "..."
-        lines.append(
-            f"| [**{repo_short}**]({repo_prs[0]['repo_url']}) "
-            f"| ⭐ {stars_display} "
-            f"| {pr_count} "
-            f"| {pr_link} — {title} |"
-        )
-
+    total_prs = sum(len(numbers) for _, numbers, _ in included)
+    total_repos = len(included)
+    total_stars = sum(stars for _, _, stars in included)
+    lines = [
+        f"**{total_prs} upstream merged pull requests · {total_repos} established open-source projects · {total_stars:,} combined repository stars.**",
+        "",
+        "Counts include only external, organization-owned public upstream repositories with at least 100 stars. Stars belong to the repositories, not my personal projects.",
+        "",
+        "<details>",
+        f"<summary>View all {total_prs} merged PRs across {total_repos} upstream repositories</summary>",
+        "",
+        "| Upstream repository | Repo stars | Merged PRs |",
+        "| --- | ---: | --- |",
+    ]
+    for repo, numbers, stars in included:
+        url = f"https://github.com/{repo}"
+        links = " · ".join(f"[#{number}]({url}/pull/{number})" for number in numbers)
+        lines.append(f"| [{repo}]({url}) | {format_stars(stars)} | {links} |")
+    lines.extend(["", "</details>"])
     return "\n".join(lines)
 
 
-def update_readme(section_content: str) -> None:
-    with open(README_PATH, "r") as f:
-        readme = f.read()
-
-    pattern = re.compile(
-        re.escape(START_MARKER) + r".*?" + re.escape(END_MARKER),
-        re.DOTALL,
-    )
-
-    if pattern.search(readme):
-        new_readme = pattern.sub(
-            f"{START_MARKER}\n{section_content}\n{END_MARKER}",
-            readme,
-        )
-    else:
-        print(f"Markers not found in README. Add {START_MARKER} and {END_MARKER} to your README.md")
-        return
-
-    with open(README_PATH, "w") as f:
-        f.write(new_readme)
-
-    print(f"README updated with {len(section_content)} chars of contribution data.")
-
-
-def main() -> None:
-    print(f"Fetching merged PRs for {GITHUB_USERNAME}...")
-    prs = fetch_merged_prs()
-    print(f"Found {len(prs)} merged PRs across {len(set(pr['repo'] for pr in prs))} repos.")
-    section = build_section(prs)
-    update_readme(section)
+def update_readme(section: str) -> None:
+    with open(README_PATH, encoding="utf-8") as file:
+        readme = file.read()
+    pattern = re.compile(re.escape(START_MARKER) + r".*?" + re.escape(END_MARKER), re.DOTALL)
+    if len(pattern.findall(readme)) != 1:
+        raise RuntimeError("Expected exactly one generated contribution section.")
+    updated = pattern.sub(lambda _: f"{START_MARKER}\n{section}\n{END_MARKER}", readme)
+    if updated != readme:
+        with open(README_PATH, "w", encoding="utf-8") as file:
+            file.write(updated)
+    print("Verified upstream contribution ledger refreshed.")
 
 
 if __name__ == "__main__":
-    main()
+    update_readme(build_section(fetch_merged_prs()))
