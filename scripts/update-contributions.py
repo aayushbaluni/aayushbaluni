@@ -99,9 +99,8 @@ def build_section(prs: list[dict]) -> str:
     total_repos = len(repos_with_stars)
     combined_stars = sum(stars for _, _, stars in repos_with_stars)
     lines.append(
-        f"**{len(prs)} external merged PRs across {len(repo_groups)} repositories**, "
-        f"including **{total_prs} merges across {total_repos} projects with {MIN_STARS}+ GitHub stars**. "
-        f"The established projects have **{combined_stars:,} combined repository stars** (not personal stars).\n"
+        f"**{total_prs} merged PRs across {total_repos} established open-source repositories ({MIN_STARS}+ stars each)** "
+        f"with **{combined_stars:,} combined repository stars**. Personal repositories and small personal-project contributions are excluded.\n"
     )
 
     lines.append("| Repository | Stars | PRs | Recent Contribution |")
