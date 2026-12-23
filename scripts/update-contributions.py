@@ -41,8 +41,7 @@ def fetch_merged_prs() -> list[dict]:
         try:
             data, _ = github_api(url)
         except urllib.error.HTTPError as e:
-            print(f"API error: {e.code} {e.reason}")
-            break
+            raise RuntimeError(f"GitHub PR search failed: {e.code} {e.reason}") from e
         items = data.get("items", [])
         if not items:
             break
@@ -98,9 +97,11 @@ def build_section(prs: list[dict]) -> str:
     lines = []
     total_prs = sum(len(rp) for _, rp, _ in repos_with_stars)
     total_repos = len(repos_with_stars)
+    combined_stars = sum(stars for _, _, stars in repos_with_stars)
     lines.append(
-        f"Merged PRs across **{total_repos} open-source repositories** "
-        f"— **{total_prs} contributions** and counting.\n"
+        f"**{len(prs)} external merged PRs across {len(repo_groups)} repositories**, "
+        f"including **{total_prs} merges across {total_repos} projects with {MIN_STARS}+ GitHub stars**. "
+        f"The established projects have **{combined_stars:,} combined repository stars** (not personal stars).\n"
     )
 
     lines.append("| Repository | Stars | PRs | Recent Contribution |")
