@@ -21,7 +21,7 @@ I build production AI products that can take actions, collaborate, and verify th
 I design and own AI-assisted contribution workflows with reproducibility, verification and review before submission. My contribution history includes fixes accepted by maintainers of AI, developer tooling, infrastructure and distributed systems projects.
 
 <!-- CONTRIBUTIONS:START -->
-**36 external merged PRs across 30 repositories**, including **32 merges across 27 projects with 100+ GitHub stars**. The established projects have over **1.12M combined repository stars** (not personal stars).
+**32 merged PRs across 27 established open-source repositories (100+ stars each)** with over **1.12M combined repository stars**. Personal repositories and small personal-project contributions are excluded.
 
 | Repository | Stars | PRs | Recent Contribution |
 |------------|-------|-----|---------------------|
