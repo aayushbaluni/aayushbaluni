@@ -32,7 +32,7 @@ My stack lives at the intersection of AI infra, Solana, and full-stack engineeri
 ## Open Source
 
 <!-- CONTRIBUTIONS:START -->
-Merged PRs across **26 open-source repositories** — **30 contributions** and counting.
+Merged PRs across **27 open-source repositories** — **32 contributions** and counting.
 
 | Repository | Stars | PRs | Recent Contribution |
 |------------|-------|-----|---------------------|
@@ -56,6 +56,7 @@ Merged PRs across **26 open-source repositories** — **30 contributions** and c
 | [**windmill**](https://github.com/windmill-labs/windmill) | ⭐ 19.2k | 1 | [#9007](https://github.com/windmill-labs/windmill/pull/9007) — fix: bind MySQL table listing to configured database name |
 | [**effect**](https://github.com/Effect-TS/effect) | ⭐ 18.0k | 1 | [#6178](https://github.com/Effect-TS/effect/pull/6178) — fix(ai-openai): deduplicate response.output items to prev... |
 | [**logto**](https://github.com/logto-io/logto) | ⭐ 15.1k | 1 | [#8747](https://github.com/logto-io/logto/pull/8747) — fix: tighten URL detection in email connector to avoid fa... |
+| [**quickwit**](https://github.com/quickwit-oss/quickwit) | ⭐ 11.9k | 2 | [#6845](https://github.com/quickwit-oss/quickwit/pull/6845) — fix(metastore): do not hold the state guard across a lazy... |
 | [**harness-sdk**](https://github.com/strands-agents/harness-sdk) | ⭐ 9.6k | 3 | [#4919](https://github.com/strands-agents/harness-sdk/pull/4919) — fix(sagemaker): keep assistant text that sits beside tool... |
 | [**reth**](https://github.com/paradigmxyz/reth) | ⭐ 5.9k | 1 | [#23075](https://github.com/paradigmxyz/reth/pull/23075) — fix(net): disable Discv5 ENR auto-update when NAT disable... |
 | [**opendal**](https://github.com/apache/opendal) | ⭐ 5.6k | 2 | [#8377](https://github.com/apache/opendal/pull/8377) — fix(core): keep the directory that failed during recursiv... |
