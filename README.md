@@ -9,7 +9,7 @@ I build production AI systems that act, collaborate, and verify outcomes — voi
 ## Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**32 upstream merged pull requests · 27 established open-source projects · 1,124,809 combined repository stars.**
+**32 upstream merged pull requests · 27 established open-source projects · 1,124,928 combined repository stars.**
 
 Counts include only external, organization-owned public upstream repositories with at least 100 stars. Stars belong to the repositories, not my personal projects.
 
@@ -19,7 +19,7 @@ Counts include only external, organization-owned public upstream repositories wi
 | Upstream repository | Repo stars | Merged PRs |
 | --- | ---: | --- |
 | [langgenius/dify](https://github.com/langgenius/dify) | 163.6k | [#35263](https://github.com/langgenius/dify/pull/35263) |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157.4k | [#12712](https://github.com/langflow-ai/langflow/pull/12712) |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157.5k | [#12712](https://github.com/langflow-ai/langflow/pull/12712) |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81.2k | [#6143](https://github.com/hoppscotch/hoppscotch/pull/6143) |
 | [grafana/grafana](https://github.com/grafana/grafana) | 78.7k | [#123976](https://github.com/grafana/grafana/pull/123976) |
 | [strapi/strapi](https://github.com/strapi/strapi) | 73.6k | [#28008](https://github.com/strapi/strapi/pull/28008) |
@@ -28,7 +28,7 @@ Counts include only external, organization-owned public upstream repositories wi
 | [usebruno/bruno](https://github.com/usebruno/bruno) | 49.0k | [#9512](https://github.com/usebruno/bruno/pull/9512) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#7766](https://github.com/agno-agi/agno/pull/7766) |
 | [directus/directus](https://github.com/directus/directus) | 39.3k | [#27121](https://github.com/directus/directus/pull/27121) |
-| [medusajs/medusa](https://github.com/medusajs/medusa) | 37.8k | [#15109](https://github.com/medusajs/medusa/pull/15109) |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 37.9k | [#15109](https://github.com/medusajs/medusa/pull/15109) |
 | [pnpm/pnpm](https://github.com/pnpm/pnpm) | 37.3k | [#11426](https://github.com/pnpm/pnpm/pull/11426) · [#11425](https://github.com/pnpm/pnpm/pull/11425) |
 | [podman-container-tools/podman](https://github.com/podman-container-tools/podman) | 33.6k | [#28633](https://github.com/podman-container-tools/podman/pull/28633) |
 | [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33.2k | [#1126](https://github.com/ScrapeGraphAI/Scrapegraph-ai/pull/1126) |
