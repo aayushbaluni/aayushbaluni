@@ -9,7 +9,7 @@ I build production AI systems that act, collaborate, and verify outcomes — voi
 ## Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**32 upstream merged pull requests · 27 established open-source projects · 1,125,495 combined repository stars.**
+**32 upstream merged pull requests · 27 established open-source projects · 1,125,586 combined repository stars.**
 
 Counts include only external, organization-owned public upstream repositories with at least 100 stars. Stars belong to the repositories, not my personal projects.
 
@@ -44,7 +44,7 @@ Counts include only external, organization-owned public upstream repositories wi
 | [apache/opendal](https://github.com/apache/opendal) | 5.6k | [#8385](https://github.com/apache/opendal/pull/8385) · [#8377](https://github.com/apache/opendal/pull/8377) |
 | [supabase/supabase-js](https://github.com/supabase/supabase-js) | 4.6k | [#2175](https://github.com/supabase/supabase-js/pull/2175) |
 | [graphprotocol/graph-node](https://github.com/graphprotocol/graph-node) | 3.2k | [#6443](https://github.com/graphprotocol/graph-node/pull/6443) |
-| [temporalio/sdk-typescript](https://github.com/temporalio/sdk-typescript) | 962 | [#2036](https://github.com/temporalio/sdk-typescript/pull/2036) |
+| [temporalio/sdk-typescript](https://github.com/temporalio/sdk-typescript) | 963 | [#2036](https://github.com/temporalio/sdk-typescript/pull/2036) |
 
 </details>
 <!-- CONTRIBUTIONS:END -->
