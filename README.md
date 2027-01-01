@@ -9,7 +9,7 @@ I build production AI systems that act, collaborate, and verify outcomes — voi
 ## Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**32 upstream merged pull requests · 27 established open-source projects · 1,127,485 combined repository stars.**
+**32 upstream merged pull requests · 27 established open-source projects · 1,127,583 combined repository stars.**
 
 Counts include only external, organization-owned public upstream repositories with at least 100 stars. Stars belong to the repositories, not my personal projects.
 
@@ -18,7 +18,7 @@ Counts include only external, organization-owned public upstream repositories wi
 
 | Upstream repository | Repo stars | Merged PRs |
 | --- | ---: | --- |
-| [langgenius/dify](https://github.com/langgenius/dify) | 164.0k | [#35263](https://github.com/langgenius/dify/pull/35263) |
+| [langgenius/dify](https://github.com/langgenius/dify) | 164.1k | [#35263](https://github.com/langgenius/dify/pull/35263) |
 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157.6k | [#12712](https://github.com/langflow-ai/langflow/pull/12712) |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81.3k | [#6143](https://github.com/hoppscotch/hoppscotch/pull/6143) |
 | [grafana/grafana](https://github.com/grafana/grafana) | 78.7k | [#123976](https://github.com/grafana/grafana/pull/123976) |
