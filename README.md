@@ -9,7 +9,7 @@ I build production AI systems that act, collaborate, and verify outcomes — voi
 ## Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**32 upstream merged pull requests · 27 established open-source projects · 1,127,759 combined repository stars.**
+**32 upstream merged pull requests · 27 established open-source projects · 1,127,845 combined repository stars.**
 
 Counts include only external, organization-owned public upstream repositories with at least 100 stars. Stars belong to the repositories, not my personal projects.
 
@@ -23,14 +23,14 @@ Counts include only external, organization-owned public upstream repositories wi
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81.3k | [#6143](https://github.com/hoppscotch/hoppscotch/pull/6143) |
 | [grafana/grafana](https://github.com/grafana/grafana) | 78.7k | [#123976](https://github.com/grafana/grafana/pull/123976) |
 | [strapi/strapi](https://github.com/strapi/strapi) | 73.7k | [#28008](https://github.com/strapi/strapi/pull/28008) |
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 63.0k | [#20192](https://github.com/twentyhq/twenty/pull/20192) |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 63.1k | [#20192](https://github.com/twentyhq/twenty/pull/20192) |
 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 55.6k | [#5993](https://github.com/FlowiseAI/Flowise/pull/5993) |
 | [usebruno/bruno](https://github.com/usebruno/bruno) | 49.1k | [#9512](https://github.com/usebruno/bruno/pull/9512) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.7k | [#7766](https://github.com/agno-agi/agno/pull/7766) |
 | [directus/directus](https://github.com/directus/directus) | 39.8k | [#27121](https://github.com/directus/directus/pull/27121) |
 | [medusajs/medusa](https://github.com/medusajs/medusa) | 38.0k | [#15109](https://github.com/medusajs/medusa/pull/15109) |
 | [pnpm/pnpm](https://github.com/pnpm/pnpm) | 37.4k | [#11426](https://github.com/pnpm/pnpm/pull/11426) · [#11425](https://github.com/pnpm/pnpm/pull/11425) |
-| [podman-container-tools/podman](https://github.com/podman-container-tools/podman) | 33.6k | [#28633](https://github.com/podman-container-tools/podman/pull/28633) |
+| [podman-container-tools/podman](https://github.com/podman-container-tools/podman) | 33.7k | [#28633](https://github.com/podman-container-tools/podman/pull/28633) |
 | [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33.3k | [#1126](https://github.com/ScrapeGraphAI/Scrapegraph-ai/pull/1126) |
 | [oraios/serena](https://github.com/oraios/serena) | 32.7k | [#1884](https://github.com/oraios/serena/pull/1884) |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27.4k | [#10851](https://github.com/deepset-ai/haystack/pull/10851) |
